@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://rabota-voditel.github.io/</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority></url>
+  <url><loc>https://rabota-voditel.github.io/prof/lichnyy-voditel-rukovoditelya.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rabota-voditel.github.io/prof/voditel.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rabota-voditel.github.io/prof/starshiy-voditel-granatometchik.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rabota-voditel.github.io/prof/voditel-avtomobilya.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rabota-voditel.github.io/prof/voditel-kategorii-v.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rabota-voditel.github.io/prof/pomoschnik-rukovoditelya.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/gorod-moskva.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/evreyskaya-avtonomnaya-oblast.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/novgorodskaya-oblast.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/gorod-sankt-peterburg.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/moskovskaya-oblast.html</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/place.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
   <url><loc>https://rabota-voditel.github.io/podat.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/lichnyy-voditel-rukovoditelya-gorod-moskva-15f69095.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-perevozka-lichnogo-sostava-sluzhba-u-doma-gorod-mosk-5a974ea4.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/starshiy-voditel-granatometchik-evreyskaya-avtonomnaya-oblas-63fd8e78.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-avtomobilya-novgorodskaya-oblast-7e2fd0b8.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-kategorii-v-s-gorod-sankt-peterburg-4ea0b428.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/pomoschnik-rukovoditelya-moskovskaya-oblast-bda8bb06.html</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
 </urlset>
