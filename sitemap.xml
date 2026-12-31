@@ -39,9 +39,9 @@
   <url><loc>https://rabota-voditel.github.io/region/gorod-moskva.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/krasnodarskiy-kray.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/samarskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/respublika-tatarstan-tatarstan.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/krasnoyarskiy-kray.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/gorod-sankt-peterburg.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
-  <url><loc>https://rabota-voditel.github.io/region/respublika-tatarstan-tatarstan.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/habarovskiy-kray.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/tulskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/rostovskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
@@ -57,19 +57,19 @@
   <url><loc>https://rabota-voditel.github.io/region/udmurtskaya-respublika.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/irkutskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/vologodskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/respublika-mordoviya.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/chelyabinskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/yaroslavskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/leningradskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/bryanskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
-  <url><loc>https://rabota-voditel.github.io/region/respublika-mordoviya.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/vladimirskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
+  <url><loc>https://rabota-voditel.github.io/region/ivanovskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/murmanskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/luganskaya-narodnaya-respublika.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/respublika-krym.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
-  <url><loc>https://rabota-voditel.github.io/region/leningradskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/kemerovskaya-oblast-kuzbass.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/stavropolskiy-kray.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/zaporozhskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
-  <url><loc>https://rabota-voditel.github.io/region/vladimirskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
-  <url><loc>https://rabota-voditel.github.io/region/ivanovskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/kaluzhskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/novgorodskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://rabota-voditel.github.io/region/ulyanovskaya-oblast.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
@@ -444,4 +444,9 @@
   <url><loc>https://rabota-voditel.github.io/vac/voditel-avtomobilya-saratovskaya-oblast-add516e5.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
   <url><loc>https://rabota-voditel.github.io/vac/personalnyy-voditel-gorod-moskva-78d66030.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
   <url><loc>https://rabota-voditel.github.io/vac/personalnyy-voditel-gorod-moskva-c0fec7ef.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-avtomobilya-legkovogo-respublika-tatarstan-tatarstan-967b2e38.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-avtomobilya-legkovogo-vladimirskaya-oblast-5ab5b7e5.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-avtomobilya-legkovogo-leningradskaya-oblast-d5935a3b.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-avtomobilya-legkovogo-ivanovskaya-oblast-9e277595.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
+  <url><loc>https://rabota-voditel.github.io/vac/voditel-avtomobilya-legkovogo-respublika-mordoviya-c7b76a08.html</loc><lastmod>2026-12-31</lastmod><priority>0.6</priority></url>
 </urlset>
